@@ -2,8 +2,8 @@
 (function () {
   var copy = {
   "en": {
-    "recruit.hero1": "Your LIVE.",
-    "recruit.hero2": "Your next level.",
+    "recruit.hero1": "Go LIVE.",
+    "recruit.hero2": "Go further.",
     "recruit.heroLead": "A dedicated manager, practical coaching and real opportunities to grow. Join a creator network that takes your ambition seriously.",
     "recruit.join": "Join NOVYRA",
     "recruit.explore": "Explore benefits",
@@ -42,11 +42,12 @@
     "recruit.step3Body": "Explore matches, agency campaigns and collaborations that fit you.",
     "recruit.step4": "Review and refine",
     "recruit.step4Body": "Review your progress, celebrate improvements and plan your next month.",
-    "recruit.regionLead": "Choose the market associated with your TikTok account, not where you happen to be today."
+    "recruit.regionLead": "Choose the market associated with your TikTok account, not where you happen to be today.",
+    "recruit.creatorsNav": "Creators"
   },
   "sv": {
-    "recruit.hero1": "Din LIVE.",
-    "recruit.hero2": "Din nästa nivå.",
+    "recruit.hero1": "Gå LIVE.",
+    "recruit.hero2": "Nå längre.",
     "recruit.heroLead": "En personlig manager, praktisk coaching och riktiga möjligheter att växa. Gå med i ett nätverk som tar dina ambitioner på allvar.",
     "recruit.join": "Gå med i NOVYRA",
     "recruit.explore": "Se förmåner",
@@ -85,11 +86,12 @@
     "recruit.step3Body": "Utforska matcher, byråkampanjer och samarbeten som passar dig.",
     "recruit.step4": "Utvärdera och förbättra",
     "recruit.step4Body": "Följ upp din utveckling, fira framsteg och planera nästa månad.",
-    "recruit.regionLead": "Välj marknaden som är kopplad till ditt TikTok-konto, inte var du befinner dig idag."
+    "recruit.regionLead": "Välj marknaden som är kopplad till ditt TikTok-konto, inte var du befinner dig idag.",
+    "recruit.creatorsNav": "Kreatörer"
   },
   "no": {
-    "recruit.hero1": "Din LIVE.",
-    "recruit.hero2": "Ditt neste nivå.",
+    "recruit.hero1": "Gå LIVE.",
+    "recruit.hero2": "Nå lenger.",
     "recruit.heroLead": "En personlig manager, praktisk veiledning og reelle muligheter til å vokse. Bli med i et nettverk som tar ambisjonene dine på alvor.",
     "recruit.join": "Bli med i NOVYRA",
     "recruit.explore": "Se fordeler",
@@ -128,11 +130,12 @@
     "recruit.step3Body": "Utforsk kamper, byråkampanjer og samarbeid som passer deg.",
     "recruit.step4": "Evaluer og forbedre",
     "recruit.step4Body": "Følg opp utviklingen, feir fremskritt og planlegg neste måned.",
-    "recruit.regionLead": "Velg markedet som er knyttet til TikTok-kontoen din, ikke hvor du befinner deg nå."
+    "recruit.regionLead": "Velg markedet som er knyttet til TikTok-kontoen din, ikke hvor du befinner deg nå.",
+    "recruit.creatorsNav": "Kreatører"
   },
   "da": {
-    "recruit.hero1": "Din LIVE.",
-    "recruit.hero2": "Dit næste niveau.",
+    "recruit.hero1": "Gå LIVE.",
+    "recruit.hero2": "Nå længere.",
     "recruit.heroLead": "En personlig manager, praktisk coaching og reelle muligheder for vækst. Bliv en del af et netværk, der tager dine ambitioner alvorligt.",
     "recruit.join": "Bliv en del af NOVYRA",
     "recruit.explore": "Se fordele",
@@ -171,11 +174,12 @@
     "recruit.step3Body": "Se på kampe, bureaukampagner og samarbejder, der passer til dig.",
     "recruit.step4": "Evaluér og forbedr",
     "recruit.step4Body": "Følg op på dine fremskridt, fejr forbedringer og planlæg næste måned.",
-    "recruit.regionLead": "Vælg markedet, der er knyttet til din TikTok-konto, ikke hvor du er i dag."
+    "recruit.regionLead": "Vælg markedet, der er knyttet til din TikTok-konto, ikke hvor du er i dag.",
+    "recruit.creatorsNav": "Creators"
   },
   "fi": {
-    "recruit.hero1": "Sinun LIVE-lähetyksesi.",
-    "recruit.hero2": "Seuraava tasosi.",
+    "recruit.hero1": "Aloita LIVE.",
+    "recruit.hero2": "Mene pidemmälle.",
     "recruit.heroLead": "Oma manageri, käytännön valmennusta ja mahdollisuuksia kasvaa. Liity verkostoon, joka ottaa tavoitteesi vakavasti.",
     "recruit.join": "Liity NOVYRAan",
     "recruit.explore": "Tutustu etuihin",
@@ -214,11 +218,12 @@
     "recruit.step3Body": "Tutustu sinulle sopiviin otteluihin, kampanjoihin ja yhteistyöhön.",
     "recruit.step4": "Arvioi ja kehitä",
     "recruit.step4Body": "Tarkista edistymisesi, juhli onnistumisia ja suunnittele ensi kuukausi.",
-    "recruit.regionLead": "Valitse TikTok-tiliisi liitetty markkina, ei nykyistä sijaintiasi."
+    "recruit.regionLead": "Valitse TikTok-tiliisi liitetty markkina, ei nykyistä sijaintiasi.",
+    "recruit.creatorsNav": "Sisällöntuottajat"
   },
   "is": {
-    "recruit.hero1": "Þitt LIVE.",
-    "recruit.hero2": "Næsta stig.",
+    "recruit.hero1": "Farðu í LIVE.",
+    "recruit.hero2": "Náðu lengra.",
     "recruit.heroLead": "Persónulegur umboðsmaður, hagnýt þjálfun og raunveruleg tækifæri til vaxtar. Gakktu í netverk sem tekur metnað þinn alvarlega.",
     "recruit.join": "Gakktu í NOVYRA",
     "recruit.explore": "Skoða fríðindi",
@@ -257,11 +262,12 @@
     "recruit.step3Body": "Skoðaðu leiki, herferðir og samvinnu sem hentar þér.",
     "recruit.step4": "Metið og bætið",
     "recruit.step4Body": "Farðu yfir framfarir, fagnaðu árangri og skipuleggðu næsta mánuð.",
-    "recruit.regionLead": "Veldu markaðinn sem tengist TikTok-reikningnum þínum, ekki staðsetningu þína í dag."
+    "recruit.regionLead": "Veldu markaðinn sem tengist TikTok-reikningnum þínum, ekki staðsetningu þína í dag.",
+    "recruit.creatorsNav": "Höfundar"
   },
   "ar": {
-    "recruit.hero1": "بثك المباشر.",
-    "recruit.hero2": "مستواك التالي.",
+    "recruit.hero1": "ابدأ البث.",
+    "recruit.hero2": "اذهب أبعد.",
     "recruit.heroLead": "مدير مخصص وتدريب عملي وفرص حقيقية للنمو. انضم إلى شبكة تأخذ طموحك بجدية.",
     "recruit.join": "انضم إلى NOVYRA",
     "recruit.explore": "اكتشف المزايا",
@@ -300,11 +306,12 @@
     "recruit.step3Body": "استكشف المباريات والحملات والتعاون المناسب لك.",
     "recruit.step4": "راجع وطوّر",
     "recruit.step4Body": "راجع تقدمك واحتفل بالتحسن وخطط للشهر المقبل.",
-    "recruit.regionLead": "اختر السوق المرتبط بحساب تيك توك وليس مكان وجودك الآن."
+    "recruit.regionLead": "اختر السوق المرتبط بحساب تيك توك وليس مكان وجودك الآن.",
+    "recruit.creatorsNav": "صُنّاع المحتوى"
   },
   "fa": {
-    "recruit.hero1": "لایو تو.",
-    "recruit.hero2": "سطح بعدی تو.",
+    "recruit.hero1": "لایو برو.",
+    "recruit.hero2": "فراتر برو.",
     "recruit.heroLead": "مدیر اختصاصی، آموزش عملی و فرصت‌های واقعی رشد. به شبکه‌ای بپیوند که هدف‌هایت را جدی می‌گیرد.",
     "recruit.join": "به NOVYRA بپیوند",
     "recruit.explore": "مزایا را ببین",
@@ -343,7 +350,8 @@
     "recruit.step3Body": "مسابقات، کمپین‌ها و همکاری‌های مناسب خودت را بررسی کن.",
     "recruit.step4": "بررسی و بهتر کن",
     "recruit.step4Body": "پیشرفتت را بررسی کن، موفقیت‌ها را جشن بگیر و ماه بعد را برنامه‌ریزی کن.",
-    "recruit.regionLead": "بازار مرتبط با حساب تیک‌تاک خود را انتخاب کن، نه مکان فعلی‌ات."
+    "recruit.regionLead": "بازار مرتبط با حساب تیک‌تاک خود را انتخاب کن، نه مکان فعلی‌ات.",
+    "recruit.creatorsNav": "کریتورها"
   }
 };
   var overrides = window.NOVYRA_I18N_FLAT_OVERRIDES = window.NOVYRA_I18N_FLAT_OVERRIDES || {};

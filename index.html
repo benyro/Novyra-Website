@@ -11,7 +11,7 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/favicon.png">
-<meta name="theme-color" content="#050505">
+<meta name="theme-color" content="#f8f6f1">
 <meta property="og:site_name" content="NOVYRA AGENCY">
 <meta property="og:title" content="NOVYRA AGENCY | Official TikTok LIVE Partner Agency">
 <meta property="og:description" content="NOVYRA AGENCY is an official TikTok LIVE partner agency helping creators grow through professional support, strategy, and LIVE development.">
@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=254">
-<link rel="stylesheet" href="/recruitment.css?v=1">
+<link rel="stylesheet" href="/recruitment.css?v=2">
 <!-- novyra-live-build: 2026-05-20-footer-legal -->
 <!-- VSCode-disk-check: 2026-05-20 file=novyra-website/index.html (must include footer-legal nav; if missing in View Source, wrong Live Server root/port) -->
 <!-- novyra-sync-marker: footer-legal-20260520 — Privacy Policy + Terms above email; missing = wrong folder or stale Live Server -->
@@ -80,6 +80,7 @@
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<link rel="stylesheet" href="/luxury.css?v=1">
 </head>
 <body class="page-home" data-i18n-title="pages.home.title">
 
@@ -94,7 +95,7 @@
   <div class="nav-links">
     <a href="/" class="active" data-i18n="nav.home">Home</a>
     <a href="/why-novyra/" data-i18n="home.whyKicker">Why NOVYRA</a>
-    <a href="/team" data-i18n="nav.team">Our Team</a>
+    <a href="/creators/" data-i18n="recruit.creatorsNav">Creators</a>
     <a href="/training" data-i18n="nav.training">Training</a>
     <a href="/app/" data-i18n="nav.app">APP</a>
     <div class="nav-dropdown" data-nav-dropdown>
@@ -125,7 +126,7 @@
   </div>
   <a href="/" class="active" data-i18n="nav.home">Home</a>
   <a href="/why-novyra/" data-i18n="home.whyKicker">Why NOVYRA</a>
-  <a href="/team" data-i18n="nav.team">Our Team</a>
+  <a href="/creators/" data-i18n="recruit.creatorsNav">Creators</a>
   <a href="/training" data-i18n="nav.training">Training</a>
   <div class="mobile-nav-group" data-mobile-nav-group>
     <button type="button" class="mobile-nav-group__trigger" aria-expanded="false" data-mobile-nav-trigger>
@@ -142,65 +143,56 @@
 </div>
 <div class="overlay" id="overlay" onclick="closeMenu()"></div>
 
-<section class="nv-hero" aria-labelledby="nv-hero-title">
-  <div class="nv-hero__inner">
-    <div class="nv-hero__content">
-      <div class="nv-eyebrow"><span class="nv-status" aria-hidden="true"></span><span data-i18n="home.heroPartnerPill">Official TikTok LIVE Partner Agency</span></div>
-      <p class="nv-brand">NOVYRA / LIVE</p>
-      <h1 id="nv-hero-title"><span data-i18n="recruit.hero1">Your LIVE.</span><br><em data-i18n="recruit.hero2">Your next level.</em></h1>
-      <p class="nv-hero__lead" data-i18n="recruit.heroLead">A dedicated manager, practical coaching and real opportunities to grow. Join a creator network that takes your ambition seriously.</p>
-      <div class="nv-actions">
-        <a class="nv-button nv-button--gold" href="https://www.tiktok.com/t/ZMBdXtxLH/" data-join-open><span data-i18n="recruit.join">Join NOVYRA</span><span aria-hidden="true">↗</span></a>
-        <a class="nv-button nv-button--outline" href="#creator-benefits"><span data-i18n="recruit.explore">Explore benefits</span><span aria-hidden="true">↓</span></a>
-      </div>
-      <ul class="nv-perks" role="list">
-        <li data-i18n="recruit.free">Free to join</li>
-        <li data-i18n="recruit.noCut">No revenue cut</li>
-        <li data-i18n="recruit.ownAccount">Your account stays yours</li>
-      </ul>
-    </div>
-    <div class="nv-hero__media">
-      <div class="nv-media-head"><span class="nv-media-index">01 / NOVYRA</span><span class="nv-live"><i aria-hidden="true"></i> LIVE</span></div>
-      <video class="nv-film" controls muted playsinline preload="none" poster="/images/novyra-live-film.jpg" aria-label="NOVYRA agency LIVE montage"><source src="/videos/website-video.mp4?v=98" type="video/mp4"></video>
-      <div class="nv-media-foot"><span data-i18n="recruit.filmCaption">Inside our LIVE community</span><span class="nv-media-index">SE+ / AU+</span></div>
-      <div class="nv-hero__badge"><span class="nv-badge-star" aria-hidden="true">✦</span><div><strong>TOP 3</strong><small>LIVE FEST 2026</small></div></div>
-    </div>
+<section class="nv-hero nv-hero--opal" aria-labelledby="nv-hero-title">
+ <div class="nv-hero__inner">
+  <div class="nv-hero__content">
+   <div class="nv-eyebrow nv-hero-kicker"><span class="nv-status" aria-hidden="true"></span><span data-i18n="home.heroPartnerPill">Official TikTok LIVE Partner Agency</span></div>
+   <h1 id="nv-hero-title"><span data-i18n="recruit.hero1">Go LIVE.</span><br><em data-i18n="recruit.hero2">Go further.</em></h1>
+   <p class="nv-hero__lead" data-i18n="recruit.heroLead">A dedicated manager, practical coaching and real opportunities to grow. Join a creator network that takes your ambition seriously.</p>
+   <div class="nv-actions">
+    <a class="nv-button nv-button--gold" href="https://www.tiktok.com/t/ZMBdXtxLH/" data-join-open><span data-i18n="recruit.join">Join NOVYRA</span><span class="nv-button-arrow" aria-hidden="true">↗</span></a>
+    <a class="nv-button nv-button--outline" href="#creator-benefits"><span data-i18n="recruit.explore">Explore benefits</span><span aria-hidden="true">↓</span></a>
+   </div>
+   <ul class="nv-perks" role="list"><li data-i18n="recruit.free">Free to join</li><li data-i18n="recruit.noCut">No revenue cut</li><li data-i18n="recruit.ownAccount">Your account stays yours</li></ul>
   </div>
+  <div class="nv-hero-visual" aria-label="Featured NOVYRA creators">
+    <div class="nv-hero-orb" aria-hidden="true"></div><div class="nv-hero-ring" aria-hidden="true"></div><span class="nv-spark nv-spark-one" aria-hidden="true">✦</span><span class="nv-spark nv-spark-two" aria-hidden="true">✧</span>
+    <div class="nv-visual-label"><span>NOVYRA</span><span data-i18n="recruit.community">THE NOVYRA COMMUNITY</span></div>
+    <div class="nv-portrait-stack">
+    <a href="https://www.tiktok.com/@mikaeil.sweden" target="_blank" rel="noopener noreferrer" class="nv-portrait nv-portrait--1"><img src="/images/creators/miki.webp" alt="Miki’s current TikTok profile photo" width="720" height="720" decoding="async"><div class="nv-portrait-label"><strong>Miki</strong><span>@mikaeil.sweden</span></div></a><a href="https://www.tiktok.com/@niliahjoy" target="_blank" rel="noopener noreferrer" class="nv-portrait nv-portrait--2"><img src="/images/creators/niliah.webp" alt="Niliah’s current TikTok profile photo" width="720" height="720" decoding="async"><div class="nv-portrait-label"><strong>Niliah</strong><span>@niliahjoy</span></div></a><a href="https://www.tiktok.com/@anoniiim.part2" target="_blank" rel="noopener noreferrer" class="nv-portrait nv-portrait--3"><img src="/images/creators/queen-a.webp" alt="Queen A’s current TikTok profile photo" width="720" height="720" decoding="async"><div class="nv-portrait-label"><strong>Queen A</strong><span>@anoniiim.part2</span></div></a><a href="https://www.tiktok.com/@briittmarie" target="_blank" rel="noopener noreferrer" class="nv-portrait nv-portrait--4"><img src="/images/creators/britt-marie.webp" alt="Britt-Marie’s current TikTok profile photo" width="720" height="720" decoding="async"><div class="nv-portrait-label"><strong>Britt-Marie</strong><span>@briittmarie</span></div></a>
+    </div>
+    <div class="nv-visual-award"><span class="nv-award-star" aria-hidden="true">✦</span><span><strong>TOP 3</strong><small>LIVE FEST 2026</small></span></div>
+    <p class="nv-visual-foot"><span>SE+ &nbsp; / &nbsp; AU+</span><span data-i18n="recruit.featured">Creators in the spotlight.</span></p>
+  </div>
+ </div>
 </section>
-<div class="home-ticker" aria-hidden="true">
-  <div class="home-ticker__track">
-    <div class="home-ticker__group">
-      <span data-i18n="home.tickerLive">LIVE Fest 2025 Winner</span>
-      <span class="home-ticker__dot">•</span>
-      <span data-i18n="home.tickerLiveTop3">Top 3 of LIVE Fest 2026</span>
-      <span class="home-ticker__dot">•</span>
-      <span data-i18n="home.heroFreeLine">Free to join · No agency fees</span>
-      <span class="home-ticker__dot">•</span>
-      <span data-i18n="home.heroPartnerPill">Official TikTok LIVE Partner Agency</span>
-      <span class="home-ticker__dot">•</span>
-      <span data-i18n="home.tickerCommunity">Top 2 of Community Fest 2026</span>
-      <span class="home-ticker__dot">•</span>
-      <span data-i18n="about.festRoundtableTitle">EU Premium Agency Club</span>
-      <span class="home-ticker__dot">•</span>
-    </div>
-    <div class="home-ticker__group">
-      <span data-i18n="home.tickerLive">LIVE Fest 2025 Winner</span>
-      <span class="home-ticker__dot">•</span>
-      <span data-i18n="home.tickerLiveTop3">Top 3 of LIVE Fest 2026</span>
-      <span class="home-ticker__dot">•</span>
-      <span data-i18n="home.heroFreeLine">Free to join · No agency fees</span>
-      <span class="home-ticker__dot">•</span>
-      <span data-i18n="home.heroPartnerPill">Official TikTok LIVE Partner Agency</span>
-      <span class="home-ticker__dot">•</span>
-      <span data-i18n="home.tickerCommunity">Top 2 of Community Fest 2026</span>
-      <span class="home-ticker__dot">•</span>
-      <span data-i18n="about.festRoundtableTitle">EU Premium Agency Club</span>
-      <span class="home-ticker__dot">•</span>
-    </div>
-  </div>
-</div>
-
+<div class="nv-accent-band" aria-label="NOVYRA achievements"><div>
+ <p><span class="nv-band-symbol" aria-hidden="true">✦</span><span data-i18n="home.tickerLive">LIVE Fest 2025 Winner</span></p>
+ <p><span class="nv-band-symbol" aria-hidden="true">✦</span><span data-i18n="home.tickerLiveTop3">Top 3 of LIVE Fest 2026</span></p>
+ <p><span class="nv-band-symbol" aria-hidden="true">✦</span><span data-i18n="home.tickerCommunity">Top 2 of Community Fest 2026</span></p>
+ <p><span class="nv-band-symbol" aria-hidden="true">✦</span><span data-i18n="about.festRoundtableTitle">EU Premium Agency Club</span></p>
+ </div></div>
 <main class="home-main">
+    <section class="nv-section" id="creator-benefits" aria-labelledby="nv-benefits-title">
+    <div class="nv-section-head"><div><p class="nv-eyebrow" data-i18n="home.whyKicker">Why NOVYRA</p><h2 id="nv-benefits-title" data-i18n="recruit.benefits">More than a name behind your LIVE.</h2></div><p data-i18n="recruit.benefitsLead">A team that helps you build a better stream and a sustainable routine, on your terms.</p></div>
+    <div class="nv-benefits-grid">
+      <article class="nv-benefit"><div class="nv-icon" aria-hidden="true">01</div><h3 data-i18n="home.whyF1Title">Personal management</h3><p data-i18n="home.whyF1Body">Strategy, feedback and direct support built around the creator.</p></article>
+      <article class="nv-benefit"><div class="nv-icon" aria-hidden="true">02</div><h3 data-i18n="home.whyF2Title">Growth &amp; performance</h3><p data-i18n="home.whyF2Body">Clear targets, LIVE reviews and actionable coaching.</p></article>
+      <article class="nv-benefit"><div class="nv-icon" aria-hidden="true">03</div><h3 data-i18n="recruit.promotion">Matches &amp; promotion</h3><p data-i18n="recruit.promotionBody">Get help planning LIVE matches and creating promotional posters for your events.</p></article>
+      <article class="nv-benefit"><div class="nv-icon" aria-hidden="true">04</div><h3 data-i18n="home.whyF3Title">Opportunities &amp; rewards</h3><p data-i18n="recruit.rewardsBody">Take part in agency campaigns and tournaments with prizes and creator rewards, subject to eligibility.</p></article>
+      <article class="nv-benefit"><div class="nv-icon" aria-hidden="true">05</div><h3 data-i18n="home.whyF4Title">Platform support</h3><p data-i18n="recruit.supportBody">Help understanding LIVE rules, account issues and LIVE Pro requirements. TikTok makes the final decisions.</p></article>
+      <article class="nv-benefit nv-benefit--partner"><div class="nv-icon" aria-hidden="true">06</div><h3>NOVYRA × TikFinity</h3><p data-i18n="recruit.partnerBody">Eligible creators can access exclusive TikFinity Pro pricing through our verified Full Partner programme.</p><a href="/partnerships/" class="nv-text-link" data-i18n="recruit.learn">Learn more →</a></article>
+    </div>
+    <a class="nv-button nv-button--outline nv-section-cta" href="/why-novyra/" data-i18n="home.whyCta">Explore Why NOVYRA →</a>
+  </section>
+<section class="nv-section nv-roster-section" id="creators" aria-labelledby="nv-creators-title">
+ <div class="nv-section-head"><div><p class="nv-eyebrow" data-i18n="recruit.community">THE NOVYRA COMMUNITY</p><h2 id="nv-creators-title" data-i18n="recruit.featured">Creators in the spotlight.</h2></div><p data-i18n="recruit.featuredLead">Different personalities. Shared ambition. Meet some of the people behind NOVYRA LIVE.</p></div>
+ <div class="nv-creator-grid nv-roster"><article class="nv-creator"><a href="https://www.tiktok.com/@mikaeil.sweden" target="_blank" rel="noopener noreferrer" class="nv-creator-photo"><img src="/images/creators/miki.webp" alt="Miki’s TikTok profile photo" width="720" height="720" loading="lazy" decoding="async"><span class="nv-photo-tag">NOVYRA / 01</span></a><div class="nv-creator-copy"><p class="nv-overline" data-i18n="recruit.creator">Creator</p><a href="https://www.tiktok.com/@mikaeil.sweden" target="_blank" rel="noopener noreferrer"><strong>Miki</strong><span>@mikaeil.sweden ↗</span></a></div></article>
+<article class="nv-creator"><a href="https://www.tiktok.com/@niliahjoy" target="_blank" rel="noopener noreferrer" class="nv-creator-photo"><img src="/images/creators/niliah.webp" alt="Niliah’s TikTok profile photo" width="720" height="720" loading="lazy" decoding="async"><span class="nv-photo-tag">NOVYRA / 02</span></a><div class="nv-creator-copy"><p class="nv-overline" data-i18n="recruit.creator">Creator</p><a href="https://www.tiktok.com/@niliahjoy" target="_blank" rel="noopener noreferrer"><strong>Niliah</strong><span>@niliahjoy ↗</span></a></div></article>
+<article class="nv-creator"><a href="https://www.tiktok.com/@anoniiim.part2" target="_blank" rel="noopener noreferrer" class="nv-creator-photo"><img src="/images/creators/queen-a.webp" alt="Queen A’s TikTok profile photo" width="720" height="720" loading="lazy" decoding="async"><span class="nv-photo-tag">NOVYRA / 03</span></a><div class="nv-creator-copy"><p class="nv-overline" data-i18n="recruit.creator">Creator</p><a href="https://www.tiktok.com/@anoniiim.part2" target="_blank" rel="noopener noreferrer"><strong>Queen A</strong><span>@anoniiim.part2 ↗</span></a></div></article>
+<article class="nv-creator"><a href="https://www.tiktok.com/@briittmarie" target="_blank" rel="noopener noreferrer" class="nv-creator-photo"><img src="/images/creators/britt-marie.webp" alt="Britt-Marie’s TikTok profile photo" width="720" height="720" loading="lazy" decoding="async"><span class="nv-photo-tag">NOVYRA / 04</span></a><div class="nv-creator-copy"><p class="nv-overline" data-i18n="recruit.creator">Creator</p><a href="https://www.tiktok.com/@briittmarie" target="_blank" rel="noopener noreferrer"><strong>Britt-Marie</strong><span>@briittmarie ↗</span></a></div></article></div>
+ <div class="nv-roster-end"><p data-i18n="recruit.yourStoryBody">You don’t need a huge following. Bring your personality, commitment and willingness to grow.</p><a href="/member/" class="nv-button nv-button--outline" data-i18n="recruit.application">How to join →</a></div>
+ </section>
   <section class="premium-section home-proof fade" aria-labelledby="home-proof-heading">
     <div class="premium-section__head">
       <p class="section-kicker" data-i18n="about.festKicker">Official results</p>
@@ -248,26 +240,6 @@
     </ul>
   </section>
 
-  <section class="nv-section" aria-labelledby="nv-creators-title">
-    <div class="nv-section-head"><div><p class="nv-eyebrow" data-i18n="recruit.community">THE NOVYRA COMMUNITY</p><h2 id="nv-creators-title" data-i18n="recruit.featured">Creators in the spotlight.</h2></div><p data-i18n="recruit.featuredLead">Different personalities. Shared ambition. Meet some of the people behind NOVYRA LIVE.</p></div>
-    <div class="nv-creator-grid">
-      <article class="nv-creator"><a href="https://www.tiktok.com/@mikaeil.sweden" target="_blank" rel="noopener noreferrer" class="nv-creator-photo"><img src="/images/mikaeilsweden.png" alt="Mikaeil" width="360" height="360" loading="lazy"><span class="nv-photo-tag">NOVYRA / LIVE</span></a><div class="nv-creator-copy"><p class="nv-overline" data-i18n="recruit.creator">Creator</p><a href="https://www.tiktok.com/@mikaeil.sweden" target="_blank" rel="noopener noreferrer"><strong>Mikaeil</strong><span>@mikaeil.sweden ↗</span></a><blockquote data-i18n="home.testi2">“I came in with zero structure. Within weeks I had a schedule, better lighting, and my first real payout goals.”</blockquote></div></article>
-      <article class="nv-creator"><a href="https://www.tiktok.com/@feliciajoh" target="_blank" rel="noopener noreferrer" class="nv-creator-photo"><img src="/images/testimonial-feliciajoh.png" alt="Felicia" width="360" height="360" loading="lazy"><span class="nv-photo-tag">NOVYRA / LIVE</span></a><div class="nv-creator-copy"><p class="nv-overline" data-i18n="recruit.creator">Creator</p><a href="https://www.tiktok.com/@feliciajoh" target="_blank" rel="noopener noreferrer"><strong>Felicia</strong><span>@feliciajoh ↗</span></a><blockquote data-i18n="home.testi1">“Clear communication and a team that actually watches your LIVEs and gives useful notes, not generic advice.”</blockquote></div></article>
-      <article class="nv-creator nv-creator--cta"><div class="nv-creator-graphic"><span>N</span><i>✦</i></div><div class="nv-creator-copy"><p class="nv-overline" data-i18n="recruit.next">YOUR NEXT CHAPTER</p><h3 data-i18n="recruit.yourStory">Your story starts here.</h3><p data-i18n="recruit.yourStoryBody">You don’t need a huge following. Bring your personality, commitment and willingness to grow.</p><a href="/member/" class="nv-text-link" data-i18n="recruit.application">How to join →</a></div></article>
-    </div>
-  </section>
-  <section class="nv-section" id="creator-benefits" aria-labelledby="nv-benefits-title">
-    <div class="nv-section-head"><div><p class="nv-eyebrow" data-i18n="home.whyKicker">Why NOVYRA</p><h2 id="nv-benefits-title" data-i18n="recruit.benefits">More than a name behind your LIVE.</h2></div><p data-i18n="recruit.benefitsLead">A team that helps you build a better stream and a sustainable routine, on your terms.</p></div>
-    <div class="nv-benefits-grid">
-      <article class="nv-benefit"><div class="nv-icon" aria-hidden="true">01</div><h3 data-i18n="home.whyF1Title">Personal management</h3><p data-i18n="home.whyF1Body">Strategy, feedback and direct support built around the creator.</p></article>
-      <article class="nv-benefit"><div class="nv-icon" aria-hidden="true">02</div><h3 data-i18n="home.whyF2Title">Growth &amp; performance</h3><p data-i18n="home.whyF2Body">Clear targets, LIVE reviews and actionable coaching.</p></article>
-      <article class="nv-benefit"><div class="nv-icon" aria-hidden="true">03</div><h3 data-i18n="recruit.promotion">Matches &amp; promotion</h3><p data-i18n="recruit.promotionBody">Get help planning LIVE matches and creating promotional posters for your events.</p></article>
-      <article class="nv-benefit"><div class="nv-icon" aria-hidden="true">04</div><h3 data-i18n="home.whyF3Title">Opportunities &amp; rewards</h3><p data-i18n="recruit.rewardsBody">Take part in agency campaigns and tournaments with prizes and creator rewards, subject to eligibility.</p></article>
-      <article class="nv-benefit"><div class="nv-icon" aria-hidden="true">05</div><h3 data-i18n="home.whyF4Title">Platform support</h3><p data-i18n="recruit.supportBody">Help understanding LIVE rules, account issues and LIVE Pro requirements. TikTok makes the final decisions.</p></article>
-      <article class="nv-benefit nv-benefit--partner"><div class="nv-icon" aria-hidden="true">06</div><h3>NOVYRA × TikFinity</h3><p data-i18n="recruit.partnerBody">Eligible creators can access exclusive TikFinity Pro pricing through our verified Full Partner programme.</p><a href="/partnerships/" class="nv-text-link" data-i18n="recruit.learn">Learn more →</a></article>
-    </div>
-    <a class="nv-button nv-button--outline nv-section-cta" href="/why-novyra/" data-i18n="home.whyCta">Explore Why NOVYRA →</a>
-  </section>
   <section class="premium-section home-app-showcase fade" aria-labelledby="home-app-heading">
     <div class="home-app-showcase__visual">
       <img src="images/novyra-app-launching.png" width="1024" height="1024" loading="lazy" decoding="async" data-i18n-attr="alt|app.promoAlt" alt="NOVYRA mobile app coming soon to iOS and Android">
@@ -339,7 +311,7 @@
 <script src="locale-da-full.js?v=196"></script>
 <script src="locale-fi-full.js?v=196"></script>
 <script src="locale-bootstrap.js?v=202"></script>
-<script src="/recruitment-i18n.js?v=1"></script>
+<script src="/recruitment-i18n.js?v=2"></script>
 <script src="script.js?v=170"></script>
 </body>
 </html>
