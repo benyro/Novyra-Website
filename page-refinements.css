@@ -318,3 +318,6 @@ body.page-partnerships .tikfinity-partner{padding:28px var(--page-gutter) 34px;b
  .nv-directory-card{padding:12px 7px 11px}
  .home-final-cta,.member-final-cta,.app-final-cta,.why-final-cta{padding:22px 15px;margin-bottom:22px}
 }
+
+/* Keep content visible as soon as the document is laid out, even before scroll-triggered animation. */
+body:is(.page-about,.page-training,.page-faqs) section.section{opacity:1!important;transform:none!important;visibility:visible!important}
