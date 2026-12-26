@@ -35,7 +35,7 @@ function normalizeSharedNavigation() {
     }
     var home = desktopLink("nav.home", "/", 0);
     var why = desktopLink("home.whyKicker", "/why-novyra", 1);
-    var team = desktopLink("nav.team", "/team", 2);
+    var team = desktopLink("recruit.creatorsNav", "/creators", 2);
     var training = desktopLink("nav.training", "/training", 3);
     var app = desktopLink("nav.app", "/app", 4);
     var dropdown = desktop.querySelector("[data-nav-dropdown]");
@@ -58,8 +58,8 @@ function normalizeSharedNavigation() {
       setI18nKey(app, "data-i18n", "nav.app", "App");
     }
     if (team) {
-      team.href = "/team/";
-      setI18nKey(team, "data-i18n", "nav.team", "Team");
+      team.href = "/creators/";
+      setI18nKey(team, "data-i18n", "recruit.creatorsNav", "Creators");
     }
     if (faqs) {
       faqs.href = "/faqs/";
@@ -86,7 +86,7 @@ function normalizeSharedNavigation() {
     });
     if (path === "/" && home) home.classList.add("active");
     if (path === "/why-novyra" && why) why.classList.add("active");
-    if (path === "/team" && team) team.classList.add("active");
+    if (path === "/creators" && team) team.classList.add("active");
     if (path === "/faqs" && faqs) faqs.classList.add("active");
     if (path === "/app" && app) app.classList.add("active");
     if (dropdown && ["/about", "/training", "/partnerships"].indexOf(path) !== -1) {
@@ -115,7 +115,7 @@ function normalizeSharedNavigation() {
     }
     var mHome = mobileLink("nav.home", "/", 0);
     var mWhy = mobileLink("home.whyKicker", "/why-novyra", 1);
-    var mTeam = mobileLink("nav.team", "/team", 2);
+    var mTeam = mobileLink("recruit.creatorsNav", "/creators", 2);
     var mTraining = mobileLink("nav.training", "/training", 3);
     var mGroup = mobile.querySelector("[data-mobile-nav-group]");
     var mPanel = mGroup && mGroup.querySelector(".mobile-nav-group__panel");
@@ -133,8 +133,8 @@ function normalizeSharedNavigation() {
       setI18nKey(mWhy, "data-i18n", "home.whyKicker", "Why NOVYRA");
     }
     if (mTeam) {
-      mTeam.href = "/team/";
-      setI18nKey(mTeam, "data-i18n", "nav.team", "Team");
+      mTeam.href = "/creators/";
+      setI18nKey(mTeam, "data-i18n", "recruit.creatorsNav", "Creators");
     }
     if (mFaqs) {
       mFaqs.href = "/faqs/";
@@ -166,7 +166,7 @@ function normalizeSharedNavigation() {
     }
     if (path === "/" && mHome) mHome.classList.add("active");
     if (path === "/why-novyra" && mWhy) mWhy.classList.add("active");
-    if (path === "/team" && mTeam) mTeam.classList.add("active");
+    if (path === "/creators" && mTeam) mTeam.classList.add("active");
     if (path === "/faqs" && mFaqs) mFaqs.classList.add("active");
     if (path === "/app" && mobileApp) mobileApp.classList.add("active");
     if (mGroup && ["/about", "/training", "/partnerships"].indexOf(path) !== -1) {
@@ -188,7 +188,7 @@ function normalizeSharedFooter() {
       ["/why-novyra/", "home.whyKicker", "Why NOVYRA"],
       ["/member/", "footer.join", "Join"],
       ["/app/", "nav.app", "App"],
-      ["/team/", "footer.team", "Team"],
+      ["/creators/", "recruit.creatorsNav", "Creators"],
       ["/training/", "footer.training", "Creator Academy"],
       ["/about/", "footer.about", "About"],
       ["/partnerships/", "footer.partnerships", "Partnerships"],
