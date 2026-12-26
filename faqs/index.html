@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=222">
+<link rel="stylesheet" href="/style.css?v=250">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -38,7 +38,57 @@
   "name": "FAQs | NOVYRA AGENCY",
   "description": "Frequently asked questions about joining NOVYRA AGENCY as a TikTok LIVE creator.",
   "isPartOf": { "@id": "https://novyraagency.com/#website" },
-  "inLanguage": "en"
+  "inLanguage": "en",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does joining cost anything?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Applying, onboarding and membership are free. NOVYRA does not take a share of your LIVE earnings. If anyone asks you to pay NOVYRA to join, please report it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who owns my TikTok account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You do. NOVYRA never asks for your password or takes ownership of your account. You retain control of your content, schedule and channel decisions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I leave Novyra anytime?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can leave without an exit fee or penalty. We will explain the relevant TikTok partner-programme steps so the transition is clear."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are there rewards and bonuses?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "NOVYRA may offer eligible creators performance-based rewards, campaigns and opportunities. Current details and qualification are confirmed directly with creators."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ban or restriction help?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "If you're restricted or banned by mistake, we help you appeal through TikTok's official channels with partner-aware context and realistic timelines. We don't sell instant-unban services — we follow the proper review path."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you guarantee viewers or income?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No — and we'll never promise otherwise. LIVE results depend on your content, consistency, audience, and platform dynamics. What we offer is honest systems, human support, and clarity around bonuses and expectations."
+      }
+    }
+  ]
 }
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
@@ -54,7 +104,7 @@
   </a>
   <div class="nav-links">
     <a href="/" data-i18n="nav.home">Home</a>
-    <a href="/member/" data-i18n="nav.member">Become a Member</a>
+    <a href="/why-novyra/" data-i18n="home.whyKicker">Why NOVYRA</a>
     <a href="/team/" data-i18n="nav.team">Our Team</a>
     <a href="/training/" data-i18n="nav.training">Training</a>
     <a href="/app/" data-i18n="nav.app">APP</a>
@@ -85,7 +135,7 @@
     </div>
   </div>
   <a href="/" data-i18n="nav.home">Home</a>
-  <a href="/member/" data-i18n="nav.member">Become a Member</a>
+  <a href="/why-novyra/" data-i18n="home.whyKicker">Why NOVYRA</a>
   <a href="/team/" data-i18n="nav.team">Our Team</a>
   <a href="/training/" data-i18n="nav.training">Training</a>
   <div class="mobile-nav-group active is-open" data-mobile-nav-group>
@@ -106,7 +156,7 @@
 <section class="hero hero--compact faqs-hero" data-hero-accent>
   <p class="section-kicker" data-i18n="faqs.heroKicker">Questions answered</p>
   <h1 id="faqs-hero-heading" data-i18n-html="faqs.heroTitleHtml">Creator <span>FAQs</span></h1>
-  <p class="hero-lead" data-i18n="faqs.heroLead">Straight answers about joining Novyra — fees, ownership, bonuses, TikFinity perks, and what life on the roster actually looks like.</p>
+  <p class="hero-lead" data-i18n="faqs.heroLead">Clear answers about joining NOVYRA, creator ownership, support, rewards and what to expect.</p>
 </section>
 
 <main class="faqs-main">
@@ -122,29 +172,29 @@
         </div>
       </header>
       <div class="faqs-accordion">
-        <details class="faqs-accordion__item" open>
-          <summary data-i18n="faqs.finePrint.q1" aria-expanded="true">Is there a contract?</summary>
-          <p data-i18n-html="faqs.finePrint.a1">No — there is no contract. You join on our terms of service only: simple, readable, and not written to trap creators. No hidden fees, no minimum commitment.<br><br>Accepting confirms your place in the Novyra Creator Network so we can support you through TikTok's official partner tools. Your account stays fully yours.</p>
+        <details class="faqs-accordion__item">
+          <summary data-i18n="faqs.finePrint.q1">Is there a contract?</summary>
+          <p data-i18n-html="faqs.finePrint.a1">There is no fixed-term agency contract or minimum commitment. Website and creator services remain subject to NOVYRA’s published terms, and your account stays yours.</p>
         </details>
         <details class="faqs-accordion__item">
           <summary data-i18n="faqs.finePrint.q2">Does joining cost anything?</summary>
-          <p data-i18n-html="faqs.finePrint.a2">No — membership is free. We don't charge to apply, onboard, or stay on the roster. There's no membership fee waiting in the background.<br><br>Your LIVE earnings are yours. Diamonds, gifts, and what TikTok pays you from streaming — we take no share. You keep 100%.<br><br>If anyone asks you to pay Novyra directly to get in, that isn't us. Please report it.</p>
+          <p data-i18n-html="faqs.finePrint.a2">No. Applying, onboarding and membership are free. NOVYRA does not take a share of your LIVE earnings. If anyone asks you to pay NOVYRA to join, please report it.</p>
         </details>
         <details class="faqs-accordion__item">
           <summary data-i18n="faqs.finePrint.q3">How does Novyra earn revenue?</summary>
-          <p data-i18n-html="faqs.finePrint.a3">From TikTok's side, not yours. Creator Networks like Novyra are paid through TikTok's official partner programme. That relationship sits between TikTok and us.<br><br>Creators don't pay Novyra, and we take no cut of your LIVE revenue. Our income comes from the partnership structure — your diamonds and gifts stay with you.<br><br>What we provide is coaching, programme access, and support that's hard to build alone on the platform.</p>
+          <p data-i18n-html="faqs.finePrint.a3">NOVYRA is compensated through TikTok’s official partner programme—not through creator membership fees or a cut of creator LIVE revenue.</p>
         </details>
         <details class="faqs-accordion__item">
           <summary data-i18n="faqs.finePrint.q4">Who owns my TikTok account?</summary>
-          <p data-i18n-html="faqs.finePrint.a4">You do — your account stays fully yours. We never request your password, claim your profile, or tell you what to stream.<br><br>Working with Novyra means a manager, the Novyra app, and partner-backed guidance when you want it. You choose your content, your schedule, and every decision about your channel.</p>
+          <p data-i18n-html="faqs.finePrint.a4">You do. NOVYRA never asks for your password or takes ownership of your account. You retain control of your content, schedule and channel decisions.</p>
         </details>
         <details class="faqs-accordion__item">
           <summary data-i18n="faqs.finePrint.q5">Are there streaming targets?</summary>
-          <p data-i18n-html="faqs.finePrint.a5">Nothing mandatory. We offer optional growth markers — bonus tiers, coaching checkpoints, push weeks — so you can see progress and know what unlocks extra support or rewards. They're there if you want structure, not as conditions you must hit to stay with us.<br><br>Novyra is built around support, not quotas.</p>
+          <p data-i18n-html="faqs.finePrint.a5">NOVYRA may agree growth markers and coaching goals with you, but the focus is useful structure—not arbitrary quotas.</p>
         </details>
         <details class="faqs-accordion__item">
           <summary data-i18n="faqs.finePrint.q6">Can I leave Novyra anytime?</summary>
-          <p data-i18n-html="faqs.finePrint.a6">Yes. You can step away whenever it makes sense for you — no exit fee, no penalty clause.<br><br>We'll explain the steps through TikTok's partner programme so your account transitions cleanly. We'd rather part on good terms than have you feel tied to us when the fit isn't right.</p>
+          <p data-i18n-html="faqs.finePrint.a6">Yes. You can leave without an exit fee or penalty. We will explain the relevant TikTok partner-programme steps so the transition is clear.</p>
         </details>
       </div>
     </div>
@@ -164,7 +214,7 @@
       <div class="faqs-accordion">
         <details class="faqs-accordion__item">
           <summary data-i18n="faqs.rewards.q1">Are there rewards and bonuses?</summary>
-          <p data-i18n="faqs.rewards.a1">Yes. Novyra runs a Monthly Bonus system with diamond tiers you can read before you stream. Qualification is manual and transparent — see our Bonus System page for current thresholds and how payouts work.</p>
+          <p data-i18n="faqs.rewards.a1">NOVYRA may offer eligible creators performance-based rewards, campaigns and opportunities. Current details and qualification are confirmed directly with creators.</p>
         </details>
         <details class="faqs-accordion__item">
           <summary data-i18n="faqs.rewards.q2">TikFinity partner perks</summary>
@@ -192,7 +242,7 @@
       <div class="faqs-accordion">
         <details class="faqs-accordion__item">
           <summary data-i18n="faqs.value.q1">I'm already making money — do I still need an agency?</summary>
-          <p data-i18n="faqs.value.a1">Many roster creators were already earning before joining. What changes is structure: a manager, the Novyra app, bonus clarity, ban/restriction support, and tooling perks — less guessing, more repeatable growth without reinventing the wheel alone.</p>
+          <p data-i18n="faqs.value.a1">Many creators are already earning before joining. NOVYRA adds management, coaching, support and relevant opportunities; the mobile app is a separate product currently in development.</p>
         </details>
         <details class="faqs-accordion__item">
           <summary data-i18n="faqs.value.q2">Ban or restriction help?</summary>
@@ -220,7 +270,7 @@
         </details>
         <details class="faqs-accordion__item">
           <summary data-i18n="faqs.growth.q2">Why Novyra over another agency?</summary>
-          <p data-i18n="faqs.growth.a2">Official TikTok LIVE partner positioning, no diamond cut, free to join, the Novyra app, manual bonus transparency, TikFinity Full Partner perks, Nordic/European operations with multilingual support, and a team that includes creators past 500k followers — built for serious LIVE operators, not hype.</p>
+          <p data-i18n="faqs.growth.a2">NOVYRA combines official TikTok LIVE partner status with personal management, free membership, no agency cut, multilingual support and verified TikFinity creator benefits.</p>
         </details>
       </div>
     </div>
@@ -256,7 +306,7 @@
         </details>
         <details class="faqs-accordion__item">
           <summary data-i18n="faqs.fit.q5">What happens after I join?</summary>
-          <p data-i18n="faqs.fit.a5">You get the Novyra app, a manager assignment, bonus and training resources, TikFinity perks when eligible, and OBS/LIVE Studio guidance where relevant. Early weeks focus on onboarding, room setup, and your first readable growth plan.</p>
+          <p data-i18n="faqs.fit.a5">Early weeks focus on onboarding, your goals and clear priorities. Eligible creators can receive management, training resources, TikFinity perks and relevant platform guidance. The NOVYRA mobile app is coming later.</p>
         </details>
         <details class="faqs-accordion__item">
           <summary data-i18n="faqs.fit.q6">Where is Novyra based?</summary>
@@ -311,12 +361,12 @@
   </div>
 </footer>
 
-<script src="/i18n.js?v=169"></script>
-<script src="/locale-faqs-full.js?v=169"></script>
-<script src="/locale-ar-fa-patches.js?v=169"></script>
-<script src="/locale-da-full.js?v=169"></script>
-<script src="/locale-fi-full.js?v=169"></script>
-<script src="/locale-bootstrap.js?v=169"></script>
-<script src="/script.js?v=150"></script>
+<script src="/i18n.js?v=204"></script>
+<script src="/locale-faqs-full.js?v=190"></script>
+<script src="/locale-ar-fa-patches.js?v=196"></script>
+<script src="/locale-da-full.js?v=196"></script>
+<script src="/locale-fi-full.js?v=196"></script>
+<script src="/locale-bootstrap.js?v=202"></script>
+<script src="/script.js?v=170"></script>
 </body>
 </html>
