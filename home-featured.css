@@ -1,0 +1,38 @@
+/* Five creator portraits in the order selected by NOVYRA, without increasing the hero height. */
+.nv-portrait-stack.nv-portrait-stack--five {
+  max-width:520px; grid-template-columns:repeat(6,minmax(0,1fr)); gap:9px;
+  padding-inline:6px; align-items:center;
+}
+.nv-portrait-stack--five .nv-portrait {
+  grid-column:span 2; aspect-ratio:1.16; border-radius:13px;
+  transform:none; min-width:0;
+}
+.nv-portrait-stack--five .nv-portrait:nth-child(4){grid-column:2/span 2;transform:none}
+.nv-portrait-stack--five .nv-portrait:nth-child(5){grid-column:4/span 2;transform:none}
+.nv-portrait-stack--five .nv-portrait:hover,.nv-portrait-stack--five .nv-portrait:focus-visible{transform:translateY(-3px)}
+.nv-portrait-stack--five .nv-portrait-label{left:7px;right:5px;bottom:7px}
+.nv-portrait-stack--five .nv-portrait-label strong{font-size:clamp(13px,1.3vw,17px)}
+.nv-portrait-stack--five .nv-portrait-label span{font-size:10px}
+.nv-creator-grid.nv-roster.nv-roster--five{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.nv-roster--five .nv-creator-photo{aspect-ratio:1.19}
+.nv-roster--five .nv-creator-copy{padding:10px 12px 12px}
+.nv-roster--five .nv-creator-copy>a strong{font-size:19px}
+@media(max-width:900px){
+ .nv-creator-grid.nv-roster.nv-roster--five{grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+ .nv-roster--five .nv-creator{grid-column:span 2}
+ .nv-roster--five .nv-creator:nth-child(4){grid-column:2/span 2}
+ .nv-roster--five .nv-creator:nth-child(5){grid-column:4/span 2}
+}
+@media(max-width:540px){
+ .nv-portrait-stack.nv-portrait-stack--five{gap:6px;padding:0 2px 3px}
+ .nv-portrait-stack--five .nv-portrait{aspect-ratio:1.13;border-width:2px;border-radius:8px}
+ .nv-portrait-stack--five .nv-portrait-label{left:4px;bottom:4px;right:3px}
+ .nv-portrait-stack--five .nv-portrait-label strong{font-size:11px}
+ .nv-portrait-stack--five .nv-portrait-label span{display:none}
+ .nv-creator-grid.nv-roster.nv-roster--five{gap:7px}
+ .nv-roster--five .nv-creator-photo{aspect-ratio:1.04}
+ .nv-roster--five .nv-creator-copy{padding:8px 6px 9px}
+ .nv-roster--five .nv-creator-copy>a strong{font-size:14px}
+ .nv-roster--five .nv-creator-copy>a span{font-size:9px;overflow-wrap:anywhere}
+ .nv-roster--five .nv-photo-tag{font-size:7px;left:5px;bottom:5px;padding:4px}
+}
