@@ -1,0 +1,323 @@
+/* NOVYRA Opal — site-wide editorial spacing. Layout is content-driven;
+   no screen-sized blank cards. Preserve generous touch targets and text. */
+:root{--section-space:clamp(26px,3.2vw,40px)}
+html.novyra-motion .fade{opacity:1!important;transform:none!important;visibility:visible!important}
+.section-kicker,.hero-tag{font-size:10px;letter-spacing:.13em;background:#ecf2f7!important;border:1px solid #d5e0e9!important;color:#355776!important;padding:5px 11px;margin-bottom:8px;line-height:1.35}
+.section-head{margin-bottom:18px}
+.section-head h2{font-size:clamp(25px,3vw,34px);line-height:1.14;margin-bottom:9px}
+.premium-section__head{margin-bottom:18px}
+.premium-section__head h2,.premium-section>h2{font-size:clamp(29px,3.6vw,45px);line-height:1.08}
+.premium-section__head>p:last-child{margin-top:9px;font-size:15px;line-height:1.55}
+body:not(.page-home) section.hero.hero--compact:not(.app-hero){padding:30px clamp(16px,3vw,40px) 25px!important;min-height:0;max-width:1180px;width:100%}
+body:not(.page-home) section.hero.hero--compact:not(.app-hero) h1{font-size:clamp(36px,5.25vw,64px);line-height:1.06;font-weight:750;letter-spacing:-.043em;margin:7px auto 0;max-width:100%;text-wrap:balance;padding-bottom:0}
+body:not(.page-home) section.hero.hero--compact:not(.app-hero) .hero-lead{margin:12px auto 0;font-size:17px;line-height:1.5;max-width:700px}
+html.novyra-hero-accent-motion [data-hero-accent] h1::after{width:55px;height:2px;margin:9px auto 0}
+.hero.hero--compact .hero-tag,.hero.hero--compact .section-kicker{margin-top:0}
+.nv-section,.page-home .premium-section.home-proof{padding:30px 0}
+.nv-section-head{margin-bottom:16px}
+.nv-section-head h2{font-size:clamp(28px,3.3vw,42px)}
+.nv-benefit{padding:16px;gap:7px}
+.nv-roster-end{padding-top:12px}
+.nv-steps article{padding:14px;gap:6px}
+.nv-region-grid article{padding:18px;gap:9px;border-radius:13px}
+.nv-region-code{font-size:30px;line-height:1}
+.home-final-cta,.member-final-cta,.app-final-cta,.why-final-cta{padding:28px clamp(16px,3vw,34px);margin-bottom:26px}
+.home-final-cta h2,.member-final-cta h2,.app-final-cta h2{font-size:clamp(29px,4.2vw,48px)}
+body.page-home .home-proof{padding:30px 0}
+body.page-home .home-app-showcase{gap:25px;padding:22px!important}
+.home-app-showcase__visual{max-width:330px}
+.home-app-showcase__copy h2{font-size:clamp(30px,3.5vw,43px)}
+.home-app-showcase__copy .app-value-list{gap:6px}
+.nv-directory-hero,.nv-directory .nv-directory-cta{padding:25px 20px}
+.nv-directory-hero h1,.nv-directory-cta h2{font-size:clamp(32px,4.3vw,50px)}
+.nv-directory .nv-roster-section{padding:22px 0 25px}
+.nv-directory-card{padding:15px 9px 13px}
+
+/* Creator Academy — the three foundations fit together, rather than a screen per card. */
+.page-training .training-section--paths{padding:24px var(--page-gutter) 26px}
+.page-training .training-path-grid{gap:12px;padding:0;background:none;margin-top:12px}
+.page-training .training-path-card{min-height:0;padding:19px 18px;gap:8px;border:1px solid #dbe3eb!important;border-radius:14px;justify-content:flex-start;background:#fffefa!important;box-shadow:0 6px 20px #17314f08!important}
+.page-training .training-path-card__number{display:grid;place-items:center;width:34px;height:34px;margin:0 0 3px;padding:0;border:1px solid #d8e2eb;border-radius:8px;background:#edf3f8;color:#496985;font-size:12px;letter-spacing:.05em}
+.page-training .training-path-card h3{margin:0;font-size:clamp(19px,2.1vw,25px);line-height:1.15;letter-spacing:-.035em;color:#233b53!important;text-transform:none;text-wrap:balance}
+.page-training .training-path-card p{margin:0;font-size:15px;line-height:1.5;max-width:38ch;color:#536275!important}
+.page-training .training-path-card:hover{box-shadow:0 10px 24px #17314f16!important}
+.academy-access{width:min(calc(100% - 40px),1100px);padding:24px 20px 27px;background:linear-gradient(145deg,#fffefa,#edf3f9);border:1px solid #dce5ec!important;border-radius:18px;margin:6px auto 30px}
+.academy-access__copy{margin:0 auto 15px;max-width:700px}
+.academy-access h2{font-size:clamp(27px,3.6vw,40px);margin:0 0 11px;color:#19344f}
+.academy-access__copy>p:last-child{font-size:15px;line-height:1.55;margin-bottom:0}
+.academy-access .cta-row{margin-top:0}
+
+/* About — compact evidence and readable light cards. */
+.page-about .about-hero__statement{font-size:clamp(16px,2.3vw,23px)!important}
+.page-about .about-intro{padding:18px var(--page-gutter) 22px}
+.about-intro__grid{padding:18px 0 0;gap:25px;align-items:center;border-top-color:#dbe3ea}
+.about-intro h2{font-size:clamp(29px,3.8vw,46px);line-height:1.08;letter-spacing:-.04em;margin:0}
+.about-intro__grid>p{font-size:16px;line-height:1.55;margin:0}
+.page-about .about-section--fest,.page-about .about-section--mission,.page-about .about-section--values{padding:25px var(--page-gutter)}
+.page-about .about-section--fest>.inner{max-width:min(100%,980px)}
+.page-about .about-fest__grid{gap:10px;margin:15px auto 0;max-width:980px;padding:0;grid-template-columns:repeat(3,minmax(0,1fr))}
+.page-about .about-fest-card,.page-about .about-fest-card--gold{background:#fffefa!important;border:1px solid #dbe3eb!important;box-shadow:none!important;border-radius:14px;padding:15px 12px;min-height:0;margin:0;gap:5px;color:#233b53!important}
+.page-about .about-fest-card--gold{background:#edf3f9!important}
+.page-about .about-fest-card__icon,.page-about .about-fest-card--gold .about-fest-card__icon{width:34px;height:34px;color:#9a7741!important}
+.page-about .about-fest-card__icon svg{width:26px;height:26px}
+.page-about .about-fest-card__place,.page-about .about-fest-card--gold .about-fest-card__place{color:#496985!important;margin:0;font-size:11px;letter-spacing:.08em}
+.page-about .about-fest-card__title{font-size:clamp(17px,2vw,24px);color:#18324b!important;letter-spacing:-.02em}
+.page-about .about-fest-card--certificate{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);grid-template-rows:auto auto;align-content:center;align-items:end;column-gap:20px;text-align:start;padding:16px 20px}
+.page-about .about-fest-certificate{grid-row:1/3;align-self:center;max-width:330px;margin:0;justify-self:center;box-shadow:none;border:1px solid #dbe3eb;border-radius:10px}
+.page-about .about-fest-card--certificate .about-fest-card__title{align-self:start}
+.page-about .about-fest-certificate a{display:block}
+.page-about .about-fest-certificate a:focus-visible{outline:2px solid #315d8c;outline-offset:3px}
+.page-about .about-section--mission .section-head,.page-about .about-section--values .section-head{margin-bottom:15px}
+.page-about .section-head--about-tight h2::before{height:2px;width:36px;margin-bottom:9px}
+.page-about .about-mv-grid{gap:10px}
+.page-about .about-mv-card{padding:17px 18px 17px 22px;border-radius:13px}
+.page-about .about-mv-card h3{margin-bottom:6px;font-size:20px}
+.page-about .about-mv-card p{margin:0;font-size:15px;line-height:1.5}
+.about-values-list{gap:7px;margin:7px 0 13px}
+.about-values-list li{margin:0;padding:10px 14px;border:1px solid #dbe3eb;background:#fffefa;box-shadow:none;border-radius:10px;font-size:15px}
+.page-about .section--about-cta{width:min(calc(100% - 40px),1120px);margin:10px auto 28px;padding:26px 18px}
+.section--about-cta .about-cta-lead{margin:7px auto 14px}
+
+/* Why NOVYRA — reduce the comparison wall and make promotional modules proportional. */
+.page-why .why-hero__lead{margin:12px auto 0;font-size:clamp(19px,2.5vw,27px);line-height:1.18}
+.page-why .why-hero__body{margin:10px auto 0;font-size:16px;line-height:1.5}
+.why-comparison{padding:28px var(--page-gutter)}
+.why-comparison__head{margin-bottom:18px}
+.why-comparison__head h2{font-size:clamp(30px,4.2vw,50px);line-height:1.05;text-wrap:balance}
+.why-comparison__head h2 span{color:#355776}
+.why-comparison__lead{margin-top:10px;font-size:16px;line-height:1.5}
+.why-comparison__grid{gap:12px}
+.why-comparison__side{border-radius:14px}
+.why-comparison__side-head{padding:15px 18px;min-height:0;border-bottom-color:#dbe3eb}
+.why-comparison__side--novyra .why-comparison__side-head{background:#edf3f8;border-bottom-color:#dbe3eb}
+.why-comparison__list li{padding:13px 17px;gap:10px;grid-template-columns:25px minmax(0,1fr);border-bottom-color:#dbe3eb!important;min-height:0}
+.why-comparison__list h3{margin:0 0 6px;font-size:15px;line-height:1.2}
+.why-comparison__list p{font-size:14px;line-height:1.5}
+.why-comparison__proof{margin-top:14px;border-color:#dbe3eb}
+.why-comparison__proof li{padding:12px 8px;min-height:0;letter-spacing:.08em;color:#3f5b78;border-color:#dbe3eb!important}
+.why-app-teaser,.why-tools-teaser{width:min(calc(100% - 40px),1180px);padding:23px 26px;gap:26px;border:1px solid #dbe3eb!important;border-radius:18px;margin:10px auto;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+.why-app-teaser__visual{max-width:320px;margin:0 auto}
+.why-tools-teaser__visual img{width:min(100%,190px)}
+.why-tools-teaser{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
+.why-app-teaser__copy h2,.why-tools-teaser__copy h2{font-size:clamp(30px,3.6vw,44px);margin-bottom:10px;line-height:1.05}
+.why-app-teaser__copy h2 span{color:#355776}
+.why-app-teaser__copy>p:not(.section-kicker),.why-tools-teaser__copy>p:not(.section-kicker){font-size:15px;line-height:1.5;margin-bottom:14px}
+.why-final-cta{margin-top:12px}
+
+/* Joining — fit and onboarding are short cards, not tall empty panels. */
+body.page-member .member-conversion section.hero.hero--compact.member-hero-premium{padding-block:29px 24px!important}
+.member-promise-list{margin:16px 0;gap:10px 23px}
+.member-promise-list li{font-size:14px}
+.member-promise-list li:not(:last-child)::after{right:-13px}
+.member-fit,.page-member .member-steps-section{padding:26px var(--page-gutter)}
+.member-quality-grid{gap:10px;padding:0;background:none}
+.member-quality-grid li{min-height:0;padding:15px 16px;gap:10px;justify-content:flex-start;border:1px solid #dbe3eb;border-radius:13px}
+.member-quality-grid span{font-size:11px}
+.member-quality-grid strong{font-size:clamp(20px,2vw,25px);line-height:1.1;overflow-wrap:anywhere}
+.member-steps-section .member-steps{gap:10px;padding:0;background:none}
+.member-steps-section .member-step{min-height:0;padding:18px 16px;gap:6px;border:1px solid #dbe3eb;border-radius:13px;text-align:start}
+.member-steps-section .member-step__num{margin:0 0 7px;font-size:13px;color:#496985}
+.member-steps-section .member-step h3{font-size:23px;line-height:1.15;margin:0 0 6px}
+.member-steps-section .member-step p{font-size:15px;line-height:1.5;margin:0}
+
+/* App — preserve real app imagery and coming-soon copy; compact the presentation. */
+body.page-app section.hero.hero--compact.app-hero{padding:27px var(--page-gutter) 24px!important;min-height:0}
+.page-app .app-hero__inner{max-width:1080px;background:transparent!important;border:0!important;box-shadow:none!important;padding:0}
+.page-app .app-hero__grid{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:30px;align-items:center}
+.page-app .app-hero h1{font-size:clamp(38px,5vw,62px);line-height:1;letter-spacing:-.05em;margin:0 0 12px}
+.page-app .app-soon-pill{margin:0 0 11px;background:#edf3f8!important;border:1px solid #d7e3ed!important}
+.page-app .app-hero__slogan{font-size:clamp(21px,2.7vw,32px);line-height:1.12;margin:0 0 12px}
+.page-app .app-hero__signals{font-size:14px;margin:0 0 12px;gap:6px 14px}
+.page-app .app-hero__exclusive{margin:0 0 6px;font-size:14px}
+.page-app .app-hero__platforms{margin:0;font-size:11px}
+.page-app .app-hero-image-wrap{max-width:390px;margin:0 auto}
+.page-app .app-hero-image{border-radius:16px;width:100%;max-width:390px}
+.page-app .app-why{width:min(calc(100% - 40px),1180px);border:1px solid #dbe3eb;border-radius:16px;padding:22px 26px}
+.page-app .app-why .app-value-list__title{margin:0 0 9px}
+.app-value-list--page{grid-template-columns:repeat(2,minmax(0,1fr));max-width:100%;gap:8px 18px}
+.app-value-list--page li{font-size:15px;line-height:1.45}
+.app-capabilities{padding:28px var(--page-gutter)}
+.app-capability-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;border:0}
+.app-capability{display:flex;flex-direction:column;justify-content:flex-start;gap:7px;padding:18px;min-height:0!important;border:1px solid #dbe3eb!important;border-radius:14px}
+.app-capability__number{margin:0;font-size:12px;color:#496985}
+.app-capability h3{font-size:23px;line-height:1.12;letter-spacing:-.025em;margin:0 0 7px;text-transform:none}
+.app-capability p{font-size:15px;line-height:1.5;margin:0}
+.app-capability .app-capability__meta{margin-top:9px;font-size:13px;line-height:1.5;color:#496985!important}
+
+/* FAQ — easy scanning and still 44px+ tap targets. */
+.page-faqs .faqs-main{padding:0 0 25px;max-width:min(960px,calc(100% - 32px))}
+.page-faqs .faqs-section{padding:18px 0 12px}
+.page-faqs .faqs-category-card{padding:10px 12px!important;margin-bottom:8px;gap:10px;border:1px solid #dbe3eb!important;border-radius:10px;align-items:center;background:#edf3f8!important;box-shadow:none!important}
+.page-faqs .faqs-category-card__icon{width:36px;height:36px;border-radius:9px;color:#496985!important;background:#fffefa!important;border-color:#dbe3eb}
+.page-faqs .faqs-category-card__copy h2{margin:0 0 4px;font-size:22px}
+.page-faqs .faqs-category-card__sub{font-size:14px;line-height:1.4;margin:0}
+.page-faqs .faqs-accordion{border:1px solid #dbe3eb!important;border-radius:11px;overflow:hidden;padding:0;box-shadow:none!important}
+.page-faqs .faqs-accordion__item{margin:0;border:0;border-bottom:1px solid #dbe3eb!important;border-radius:0;box-shadow:none!important;min-height:0}
+.page-faqs .faqs-accordion__item:last-child{border-bottom:0!important}
+.page-faqs .faqs-accordion__item summary{min-height:44px;padding:12px 16px;line-height:1.4;font-size:16px;overflow-wrap:anywhere}
+.page-faqs .faqs-accordion__item p{padding:9px 16px 14px;font-size:15px;line-height:1.55;margin:0}
+.page-faqs .faqs-accordion__item summary::after{margin-inline-start:10px}
+.page-faqs .section--faqs-cta{padding:23px 16px;margin-top:18px}
+.page-faqs .section--faqs-cta .about-cta-lead{margin:7px auto 15px}
+
+/* Partnership — keep genuine partner badge and remove residual dark theme. */
+body.page-partnerships .tikfinity-partner{padding:28px var(--page-gutter) 34px;background:radial-gradient(ellipse at 50% 0,#e5edf6,transparent 58%),#f8f6f1;border-top:0}
+.page-partnerships .tikfinity-partner__head{margin-bottom:16px}
+.page-partnerships .tikfinity-partner__title{font-size:clamp(33px,4.7vw,57px);line-height:1.04;letter-spacing:-.04em;margin:0 0 8px;background:none;color:#18324b!important;-webkit-text-fill-color:#18324b!important}
+.page-partnerships .tikfinity-partner__subhead{color:#496985!important;font-size:13px}
+.page-partnerships .tikfinity-partner__card{background:#fffefa!important;border:1px solid #dbe3eb!important;border-radius:18px}
+.page-partnerships .tikfinity-partner__card-inner{padding:23px;gap:24px;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
+.page-partnerships .tikfinity-partner__lead{color:#536275;font-size:15px;line-height:1.5;margin-bottom:13px}
+.tikfinity-partner__pro-pill{margin-bottom:12px;padding:7px 11px;border-color:#d7e3ed;color:#284762;background:#edf3f8;box-shadow:none}
+.tikfinity-partner__benefits-title{margin:12px 0 11px;font-size:24px}
+.page-partnerships .tikfinity-partner__features{gap:8px 16px;margin-bottom:15px}
+.tikfinity-partner__feature{font-size:14px;line-height:1.45}
+.tikfinity-partner__actions{margin-bottom:12px}
+.tikfinity-partner__disclaimer{color:#536275;font-size:13px}
+.page-partnerships .tikfinity-partner__badge-frame{padding:12px;background:#f5f8fc;border:1px solid #dbe3eb;box-shadow:none}
+.page-partnerships .tikfinity-partner__badge{width:min(100%,230px)}
+
+/* Readable policy/terms pages: normal document rhythm, no content removed. */
+.page-privacy .section,.page-terms .section{padding:23px var(--page-gutter) 32px}
+.page-privacy .section>.inner,.page-terms .section>.inner{max-width:min(860px,100%);text-align:start}
+.page-privacy .inner h2,.page-terms .inner h2{font-size:23px;line-height:1.22;margin:23px 0 9px;text-align:start}
+.page-privacy .inner p,.page-terms .inner p,.page-privacy .inner li,.page-terms .inner li{font-size:16px;line-height:1.62;margin-bottom:10px}
+.page-privacy .inner ul,.page-terms .inner ul{margin-bottom:12px}
+.page-privacy .inner .section-kicker,.page-terms .inner .section-kicker{font-size:11px;margin-bottom:5px}
+.footer-glow-line{margin-bottom:7px;background:linear-gradient(90deg,transparent,#a6bed5,transparent)}
+.site-footer{padding-top:18px;padding-bottom:calc(16px + var(--novyra-safe-bottom))}
+.footer-inner,.footer-inner--lux{gap:7px}
+.footer-brand .sub{margin-top:4px}
+.footer-links{gap:7px 18px}
+.site-footer .footer-legal{flex-direction:row;flex-wrap:wrap;gap:9px;padding:2px 0 3px}
+.footer-email-row,.footer-inner--lux .footer-email-row{padding:0 0 5px}
+.footer-copy,.footer-inner--lux .footer-copy{padding:4px 0 0}
+.footer-links a,.footer-legal a{text-decoration-thickness:1px;line-height:1.5}
+
+@media(max-width:900px){
+ .nv-section,.page-home .premium-section.home-proof{padding:25px 0}
+ .about-intro__grid{gap:15px}
+ .page-app .app-hero__grid{gap:18px}
+ .page-app .app-hero-image-wrap,.page-app .app-hero-image{max-width:325px}
+ .app-capability-list{gap:9px}
+ .app-capability{padding:15px}
+ .why-app-teaser,.why-tools-teaser{padding:20px;gap:18px}
+ .page-partnerships .tikfinity-partner__card-inner{padding:18px;gap:16px}
+}
+@media(max-width:767px){
+ :root{--section-space:24px}
+ body:not(.page-home) section.hero.hero--compact:not(.app-hero){padding:22px 16px 19px!important}
+ body:not(.page-home) section.hero.hero--compact:not(.app-hero) h1{font-size:clamp(30px,8.5vw,45px);line-height:1.08}
+ body:not(.page-home) section.hero.hero--compact:not(.app-hero) .hero-lead{font-size:15px;margin-top:9px}
+ .section-head{margin-bottom:12px}
+ .section-head h2{font-size:26px}
+ .premium-section__head{margin-bottom:14px}
+ .premium-section__head h2,.premium-section>h2{font-size:clamp(27px,7vw,36px)}
+ .premium-section__head>p:last-child{font-size:14px}
+ .page-training .training-section--paths{padding:19px 16px 20px}
+ .page-training .training-path-grid{grid-template-columns:1fr;gap:8px}
+ .page-training .training-path-card{display:grid;grid-template-columns:34px minmax(0,1fr);align-content:start;gap:4px 10px;padding:13px 12px;min-height:0!important}
+ .page-training .training-path-card__number{grid-row:1/3;align-self:start;margin:0}
+ .page-training .training-path-card h3{grid-column:2;font-size:20px;line-height:1.15}
+ .page-training .training-path-card p{grid-column:2;font-size:14px;line-height:1.45}
+ .academy-access{width:calc(100% - 32px);padding:19px 14px;margin:5px auto 22px}
+ .academy-access h2{font-size:28px;margin-bottom:7px}
+ .academy-access__copy{margin-bottom:11px}
+ .academy-access__copy>p:last-child{font-size:14px}
+ .page-about .about-intro{padding:15px 16px}
+ .about-intro__grid{grid-template-columns:1fr;gap:9px;padding-top:12px}
+ .about-intro h2{font-size:30px}
+ .about-intro__grid>p{font-size:15px}
+ .page-about .about-section--fest,.page-about .about-section--mission,.page-about .about-section--values{padding:19px 16px}
+ .page-about .about-fest__grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+ .page-about .about-fest-card:nth-child(3){grid-column:1/-1}
+ .page-about .about-fest-card{padding:12px;gap:4px;border-radius:10px}
+ .page-about .about-fest-card--certificate{grid-column:1/-1;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:4px 9px;padding:10px}
+ .page-about .about-fest-card__title{font-size:16px;line-height:1.2}
+ .page-about .about-fest-card__place{font-size:10px;letter-spacing:.04em}
+ .page-about .about-fest-card__icon{width:27px;height:27px}
+ .page-about .about-mv-grid{grid-template-columns:1fr;gap:8px;max-width:100%}
+ .page-about .about-mv-card{padding:14px 14px 14px 19px}
+ .about-values-list li{font-size:14px;padding:10px 12px}
+ .page-about .section--about-cta{width:calc(100% - 32px);margin:6px auto 22px;padding:20px 14px}
+ .why-comparison{padding:20px 16px}
+ .why-comparison__head h2{font-size:32px}
+ .why-comparison__lead{font-size:14px;line-height:1.5}
+ .why-comparison__grid{grid-template-columns:1fr;gap:10px}
+ .why-comparison__list li{padding:12px 13px;gap:8px;grid-template-columns:23px minmax(0,1fr)}
+ .why-comparison__list h3{font-size:15px}
+ .why-comparison__list p{font-size:14px}
+ .why-comparison__proof li{font-size:10px;padding:10px 6px}
+ .why-app-teaser,.why-tools-teaser{width:calc(100% - 32px);grid-template-columns:1fr;gap:13px;padding:16px;margin:7px auto}
+ .why-app-teaser__visual{width:min(100%,240px);margin:0 auto}
+ .why-tools-teaser__visual img{width:min(100%,145px)}
+ .why-app-teaser__copy h2,.why-tools-teaser__copy h2{font-size:30px}
+ .why-app-teaser__copy>p:not(.section-kicker),.why-tools-teaser__copy>p:not(.section-kicker){font-size:14px;margin-bottom:10px}
+ body.page-member .member-conversion section.hero.hero--compact.member-hero-premium{padding-block:21px 17px!important}
+ .member-promise-list{flex-direction:row;justify-content:center;gap:7px 12px;margin:13px 0}
+ .member-promise-list li{font-size:12px}
+ .member-fit,.page-member .member-steps-section{padding:21px 16px}
+ .member-quality-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .member-quality-grid li{padding:12px;min-height:0;gap:6px}
+ .member-quality-grid strong{font-size:19px}
+ .member-steps-section .member-steps{grid-template-columns:1fr;gap:8px}
+ .member-steps-section .member-step{display:grid;grid-template-columns:30px minmax(0,1fr);gap:4px 8px;padding:13px;min-height:0}
+ .member-steps-section .member-step__num{grid-row:1/3}
+ .member-steps-section .member-step h3,.member-steps-section .member-step p{grid-column:2}
+ .member-steps-section .member-step h3{font-size:19px;margin:0}
+ .member-steps-section .member-step p{font-size:14px}
+ body.page-app section.hero.hero--compact.app-hero{padding:19px 16px 20px!important}
+ .page-app .app-hero__grid{grid-template-columns:1fr;gap:16px}
+ .page-app .app-hero-image-wrap{order:1;width:min(100%,245px)}
+ .page-app .app-hero-image{border-radius:12px}
+ .page-app .app-hero__copy{text-align:center}
+ .page-app .app-hero h1{font-size:clamp(36px,10vw,49px);margin-bottom:9px}
+ .page-app .app-hero__slogan{font-size:23px;margin-bottom:9px}
+ .page-app .app-hero__signals{justify-content:center;margin-bottom:8px;font-size:13px}
+ .page-app .app-why{width:calc(100% - 32px);padding:17px 14px}
+ .app-value-list--page{grid-template-columns:1fr;gap:6px}
+ .app-value-list--page li{font-size:14px}
+ .app-capabilities{padding:23px 16px}
+ .app-capability-list{grid-template-columns:1fr;gap:8px}
+ .app-capability{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:14px;min-height:0!important}
+ .app-capability h3{font-size:20px;margin:0 0 5px}
+ .app-capability p{font-size:14px}
+ .app-capability .app-capability__meta{font-size:12px;margin-top:6px}
+ .page-faqs .faqs-section{padding:13px 0 9px}
+ .page-faqs .faqs-category-card{padding:9px 10px!important;margin-bottom:6px}
+ .page-faqs .faqs-category-card__copy h2{font-size:20px}
+ .page-faqs .faqs-category-card__sub{font-size:13px}
+ .page-faqs .faqs-accordion__item summary{font-size:15px;padding:11px 12px}
+ .page-faqs .faqs-accordion__item p{padding:8px 12px 12px;font-size:14px}
+ .page-faqs .section--faqs-cta{margin-top:12px;padding:19px 12px}
+ body.page-partnerships .tikfinity-partner{padding:22px 16px 25px}
+ .page-partnerships .tikfinity-partner__head{margin-bottom:12px}
+ .page-partnerships .tikfinity-partner__title{font-size:35px}
+ .page-partnerships .tikfinity-partner__card-inner{grid-template-columns:1fr;gap:12px;padding:15px}
+ .page-partnerships .tikfinity-partner__badge-frame{padding:5px;border-radius:10px}
+ .page-partnerships .tikfinity-partner__badge{width:min(100%,145px)}
+ .tikfinity-partner__benefits-title{font-size:22px;margin-top:9px}
+ .page-partnerships .tikfinity-partner__features{grid-template-columns:1fr}
+ .page-privacy .section,.page-terms .section{padding:17px 16px 25px}
+ .page-privacy .inner h2,.page-terms .inner h2{font-size:21px;margin:19px 0 8px}
+ .page-privacy .inner p,.page-terms .inner p,.page-privacy .inner li,.page-terms .inner li{font-size:15px}
+ .footer-links{gap:7px 13px}
+ .footer-links a{font-size:13px}
+ .footer-inner,.footer-inner--lux{gap:7px}
+}
+@media(max-width:540px){
+ .nv-section,.page-home .premium-section.home-proof{width:calc(100% - 32px);padding:23px 0}
+ .nv-section-head h2{font-size:clamp(27px,7.7vw,32px)}
+ .nv-benefit{padding:12px 13px}
+ .nv-steps article{padding:12px}
+ body.page-home .home-app-showcase{padding:14px!important;gap:12px}
+ .home-app-showcase__visual{max-width:230px}
+ .nv-directory-hero,.nv-directory .nv-directory-cta{padding:21px 14px}
+ .nv-directory-hero h1,.nv-directory-cta h2{font-size:31px}
+ .nv-directory .nv-roster-section{padding:18px 0 20px}
+ .nv-directory-card{padding:12px 7px 11px}
+ .home-final-cta,.member-final-cta,.app-final-cta,.why-final-cta{padding:22px 15px;margin-bottom:22px}
+}
+
+/* Keep content visible as soon as the document is laid out, even before scroll-triggered animation. */
+body:is(.page-about,.page-training,.page-faqs) section.section{opacity:1!important;transform:none!important;visibility:visible!important}
