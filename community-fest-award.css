@@ -1,0 +1,16 @@
+/* Compact certificate preview; the original is available at full size. */
+.page-home .home-proof__item.community-fest-award,
+.page-about .about-fest-card.community-fest-award {
+  display:grid; grid-template-columns: minmax(0, 60px) minmax(0, 1fr);
+  align-items:center; justify-content:center; gap:12px; text-align:start;
+}
+.community-fest-award__image {display:block; width:100%; max-width:76px; justify-self:center; border-radius:6px; overflow:hidden; box-shadow:0 2px 8px #18324b18;}
+.community-fest-award__image img {display:block; width:100%; height:auto; aspect-ratio:865/1536; object-fit:contain;}
+.community-fest-award__image:focus-visible {outline:2px solid #315d8c; outline-offset:3px;}
+.community-fest-award__copy {display:grid; gap:4px; min-width:0; align-content:center;}
+.community-fest-award__copy small {font-size:10px; line-height:1.3; color:#496985;}
+@media (max-width: 600px) {
+  .page-home .home-proof__item.community-fest-award {grid-template-columns: minmax(0, 43px) minmax(0, 1fr); gap:6px; padding:9px;}
+  .page-home .community-fest-award__copy strong {font-size:15px;}
+  .page-about .about-fest-card.community-fest-award {grid-template-columns: minmax(0, 60px) minmax(0, 1fr);}
+}
