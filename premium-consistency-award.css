@@ -1,0 +1,30 @@
+/* Pair the Athens certificate with the matching trophy. Both originals open in a new tab. */
+.page-home .home-proof__item--certificate.premium-consistency-award,
+.page-about .about-fest-card--certificate.premium-consistency-award {
+  display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);
+  grid-template-rows:auto; gap:14px; align-items:center;
+}
+.page-home .home-proof__certificate.premium-consistency-award__gallery,
+.page-about .about-fest-certificate.premium-consistency-award__gallery {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px;
+  max-width:none; width:100%; min-width:0; grid-row:auto; margin:0;
+  border:0!important; background:transparent!important; overflow:visible; box-shadow:none;
+  align-items:stretch;
+}
+.premium-consistency-award__gallery a {
+  display:grid; align-items:center; min-width:0; border-radius:7px;
+  overflow:hidden; background:#fffefa; border:1px solid #dbe3eb;
+}
+.premium-consistency-award__gallery a img {
+  display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:contain;
+}
+.premium-consistency-award__gallery a:focus-visible {outline:2px solid #315d8c; outline-offset:3px;}
+.premium-consistency-award__copy {display:grid; gap:5px; min-width:0;}
+.premium-consistency-award__copy small {font-size:11px; line-height:1.35; color:#496985;}
+@media (max-width:640px) {
+  .page-home .home-proof__item--certificate.premium-consistency-award,
+  .page-about .about-fest-card--certificate.premium-consistency-award {
+    grid-template-columns:minmax(0,1fr); gap:8px;
+  }
+  .premium-consistency-award__copy {text-align:center; gap:3px;}
+}
