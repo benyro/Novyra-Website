@@ -20,7 +20,10 @@
 }
 .premium-consistency-award__gallery a:focus-visible {outline:2px solid #315d8c; outline-offset:3px;}
 .premium-consistency-award__copy {display:grid; gap:5px; min-width:0;}
-.premium-consistency-award__copy small {font-size:11px; line-height:1.35; color:#496985;}
+/* Match the deep navy used by the rest of the site's achievement headings. */
+.page-home .premium-consistency-award .premium-consistency-award__copy strong,
+.page-about .premium-consistency-award .premium-consistency-award__copy h3 {color:#18324b!important;}
+.premium-consistency-award__copy small {font-size:11px; line-height:1.35; color:#18324b;}
 @media (max-width:640px) {
   .page-home .home-proof__item--certificate.premium-consistency-award,
   .page-about .about-fest-card--certificate.premium-consistency-award {
